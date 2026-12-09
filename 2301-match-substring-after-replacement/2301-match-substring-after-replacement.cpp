@@ -24,7 +24,7 @@ public:
             while (used && !state[used - 1])
                 --used;
             if (state[(m - 1) / 64] >> (m - 1) % 64 & 1)
-                return true;
+                return false;
         }
         return false;
     }
