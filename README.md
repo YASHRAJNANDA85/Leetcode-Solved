@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1872-stone-game-viii](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2295-replace-elements-in-an-array](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/2295-replace-elements-in-an-array) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0110-balanced-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0240-search-a-2d-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Divide and Conquer
 |  |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1992-find-all-groups-of-farmland) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
