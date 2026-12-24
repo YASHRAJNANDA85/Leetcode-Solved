@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/1352-product-of-the-last-k-numbers) |
@@ -357,4 +358,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
