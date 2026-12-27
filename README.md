@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3871-count-commas-in-range-ii](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3894-traffic-signal-color) |
 ## Memoization
 |  |
 | ------- |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/YASHRAJNANDA85/Leetcode-Solved/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
